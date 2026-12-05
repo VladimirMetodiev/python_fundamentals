@@ -10,7 +10,7 @@ sys.stdout.flush()
 
 name = sys.stdin.readline().strip()
 symbols = sys.stdout.write(f'Hi {name}!\n') # При добавянето на нов ред `\n` текта се отпечатва веднага.
-sys.stdout.write(f'Written haracters: {symbols}\n')
+sys.stdout.write(f'Written characters: {symbols}\n')
 sys.stdout.write(f'{'=' * 30}\n')
 
 sys.stdout.write('Loading: ')
