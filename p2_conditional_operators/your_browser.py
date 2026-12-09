@@ -20,9 +20,7 @@ while True:
         sys.stderr.write('Please, select your browser:\n')
         print_browsers()
 
-if browser_number in [1, 2, 3, 4, 5, 6]:
-    print(f'You are using {browsers[browser_number]}.')
-elif browser_number == 7:
+if browser_number in [1, 2, 3, 4, 5, 6, 7]:
     print(f'You are using {browsers[browser_number]}.')
 else:
     print(f'You typed the {browsers[0]}.')
