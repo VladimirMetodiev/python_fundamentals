@@ -12,7 +12,8 @@ try:
     print(f'Min value: {lowest}')
     sorted_data = sorted(data)
     # print(sorted_data)
-    median_element = sorted_data[len(sorted_data) // 2 - 1]
+    length = len(sorted_data)
+    median_element = sorted_data[length // 2 - 1] if length % 2 == 0 else sorted_data[length // 2]
     print(f'Median element: {median_element}')
 except ValueError:
     print('This is not a nuumber!', file=sys.stderr)
@@ -26,8 +27,8 @@ except ValueError:
 # Median element: 48.0
 
 
-# Enter numbers separated by commas: 2,4,8,16,32,64,128,256,512,1024
-# Average: 204.60
-# Max value: 1024.0
+# Enter numbers separated by commas: 2,4,8,16,32,64,128,256,512,1024,2048
+# Average: 372.18
+# Max value: 2048.0
 # Min value: 2.0
-# Median element: 32.0
+# Median element: 64.0
