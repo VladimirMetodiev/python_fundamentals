@@ -1,6 +1,7 @@
 import sys
+from collections.abc import Sequence
 
-def binary_search(numbers, target):
+def binary_search(numbers: Sequence[int], target: int) -> int:
     # В Python `if not numbers` е равнозначно на `if numbers == None or len(numbers) == 0`
     if not numbers:
         return -1
@@ -9,7 +10,7 @@ def binary_search(numbers, target):
     right = len(numbers) - 1
 
     while left <= right:
-        # В Python целите числа напрактика нямат ограничения, затова мога да нипиша `(right + left) // 2`.
+        # В Python типът `int` няма ограничения, затова мога да нипиша `(right + left) // 2`.
         middle = left + (right - left) // 2
 
         if numbers[middle] == target:
