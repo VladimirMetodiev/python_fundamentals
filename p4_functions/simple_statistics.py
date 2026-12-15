@@ -16,7 +16,7 @@ try:
     median_element = sorted_data[length // 2 - 1] if length % 2 == 0 else sorted_data[length // 2]
     print(f'Median element: {median_element}')
 except ValueError:
-    print('This is not a nuumber!', file=sys.stderr)
+    print('This is not a number!', file=sys.stderr)
 
 
 
