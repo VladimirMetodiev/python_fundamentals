@@ -44,3 +44,16 @@ try:
 except ValueError as e:
     print(f'Error: {e}', file=sys.stderr)
     sys.exit(1)
+
+
+
+# A = P*(1+r/n)^(n*t)
+
+# A - обща стойност
+# P - главница
+# r - годишен лихвен процент
+# t - срок на олихвяване в години
+# n - брой начислявания на лихва през годината (n >= 1)
+
+# `https://bogleheads-bg.org/dict/compounding/`
+# `https://www.investopedia.com/terms/c/compoundinterest.asp`
