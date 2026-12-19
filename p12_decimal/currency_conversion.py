@@ -48,7 +48,7 @@ try:
     amount = input('Enter an amount to convert: ')
     from_currency = input('From currency: ')
     to_currency = input('To currency: ')
-    result = convert_currency(None, from_currency, to_currency, bgn_exchange_rates)
+    result = convert_currency(amount, from_currency, to_currency, bgn_exchange_rates)
     print(f'{result['final_amount']} {result['currency']}')
 except ValueError as e:
     print(f'Error: {e}', file=sys.stderr)
